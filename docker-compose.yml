@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: cinera
+      POSTGRES_USER: cinera
+      POSTGRES_PASSWORD: cinera
+    ports:
+      - "5433:5432"   # 5433 on host to avoid clashing with a local Postgres
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
