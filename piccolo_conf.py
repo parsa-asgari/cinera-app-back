@@ -13,4 +13,12 @@ DB = PostgresEngine(
     }
 )
 
-APP_REGISTRY = AppRegistry(apps=["app.apps.core.piccolo_app"])
+APP_REGISTRY = AppRegistry(
+    apps=[
+        "app.apps.core.piccolo_app",
+        "app.apps.accounts.piccolo_app",
+        "app.apps.catalog.piccolo_app",
+        "app.apps.social.piccolo_app",
+        "app.apps.journal.piccolo_app",
+    ]
+)

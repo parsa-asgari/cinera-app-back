@@ -1,0 +1,221 @@
+[
+  {
+    "id": "l1",
+    "slug": "classics-before-30",
+    "username": "faramarz",
+    "title": "کلاسیک‌هایی که باید قبل از ۳۰ سالگی دید",
+    "description": "فیلم‌هایی که زبان سینما را ساختند. به ترتیب اهمیت، نه به ترتیب سال ساخت.",
+    "ranked": true,
+    "entries": [
+      {
+        "movieSlug": "godfather-1972",
+        "note": "اگر فقط یک فیلم از این لیست می‌بینید، همین باشد."
+      },
+      {
+        "movieSlug": "the-matrix-1999",
+        "note": "کلاسیکِ نسل ما؛ همه‌ی اکشن‌های بعدش از اینجا آمده‌اند."
+      },
+      {
+        "movieSlug": "the-shawshank-redemption-1994",
+        "note": "برای روزهایی که امیدتان را گم کرده‌اید."
+      },
+      {
+        "movieSlug": "taxi-driver-1976",
+        "note": "تنهایی در شهر بزرگ، بی‌رحم‌تر از هر فیلم ترسناکی."
+      },
+      {
+        "movieSlug": "pulp-fiction-1994",
+        "note": "اینکه می‌شود داستان را از وسط شروع کرد، از همین فیلم یاد گرفتم."
+      },
+      {
+        "movieSlug": "spirited-away-2001",
+        "note": "تنها انیمیشن لیست؛ و شاید ماندگارترینش."
+      }
+    ],
+    "createdAt": "2025-02-14",
+    "updatedAt": "2026-11-22",
+    "likes": 120
+  },
+  {
+    "id": "l2",
+    "slug": "mind-bending",
+    "username": "mina",
+    "title": "فیلم‌هایی که ذهنت را به هم می‌ریزند",
+    "description": "برای شب‌هایی که می‌خواهید بعد از فیلم تا صبح به سقف خیره شوید.",
+    "ranked": false,
+    "entries": [
+      {
+        "movieSlug": "the-matrix-1999",
+        "note": null
+      },
+      {
+        "movieSlug": "inception-2010",
+        "note": null
+      },
+      {
+        "movieSlug": "interstellar-2014",
+        "note": null
+      },
+      {
+        "movieSlug": "parasite-2019",
+        "note": null
+      },
+      {
+        "movieSlug": "a-separation-2011",
+        "note": null
+      }
+    ],
+    "createdAt": "2025-06-02",
+    "updatedAt": "2026-11-27",
+    "likes": 86
+  },
+  {
+    "id": "l3",
+    "slug": "best-gangster-films",
+    "username": "parsa",
+    "title": "بهترین فیلم‌های گنگستری",
+    "description": "خانواده، وفاداری، خیانت. لیستی که مدام به‌روزش می‌کنم.",
+    "ranked": true,
+    "entries": [
+      {
+        "movieSlug": "godfather-1972",
+        "note": "بی‌رقیب. هیچ فیلم گنگستری دیگری به این جایگاه نزدیک نشده."
+      },
+      {
+        "movieSlug": "pulp-fiction-1994",
+        "note": "گنگسترهایی که بیشتر از آدم کشتن، درباره‌ی همبرگر حرف می‌زنند."
+      }
+    ],
+    "createdAt": "2023-10-11",
+    "updatedAt": "2026-11-09",
+    "likes": 54
+  },
+  {
+    "id": "l4",
+    "slug": "rewatch-every-year",
+    "username": "kaveh",
+    "title": "هر سال دوباره می‌بینم",
+    "description": "فیلم‌هایی که هر بار چیز تازه‌ای در تصویرشان پیدا می‌کنم.",
+    "ranked": false,
+    "entries": [
+      {
+        "movieSlug": "the-matrix-1999",
+        "note": null
+      },
+      {
+        "movieSlug": "godfather-1972",
+        "note": null
+      },
+      {
+        "movieSlug": "interstellar-2014",
+        "note": null
+      },
+      {
+        "movieSlug": "spirited-away-2001",
+        "note": null
+      },
+      {
+        "movieSlug": "inception-2010",
+        "note": null
+      },
+      {
+        "movieSlug": "the-shawshank-redemption-1994",
+        "note": null
+      }
+    ],
+    "createdAt": "2024-08-20",
+    "updatedAt": "2026-11-21",
+    "likes": 33
+  },
+  {
+    "id": "l5",
+    "slug": "film-school-essentials",
+    "username": "neda",
+    "title": "واحدهای درسی دانشکده‌ی سینما",
+    "description": "فیلم‌هایی که استادها بارها سر کلاس نشانمان دادند، با یادداشت‌هایی از جزوه‌هایم.",
+    "ranked": true,
+    "entries": [
+      {
+        "movieSlug": "godfather-1972",
+        "note": "درس نورپردازی: سایه‌های گوردون ویلیس روی چشم‌های براندو."
+      },
+      {
+        "movieSlug": "the-matrix-1999",
+        "note": "درس تدوین اکشن و جلوه‌ی bullet time."
+      },
+      {
+        "movieSlug": "a-separation-2011",
+        "note": "درس فیلم‌نامه: هر اطلاعاتی که اول فیلم می‌گیریم، آخر فیلم معنای دیگری پیدا می‌کند."
+      },
+      {
+        "movieSlug": "taxi-driver-1976",
+        "note": "درس قاب‌بندی: شخصیتی که حتی میان جمعیت هم تنها در قاب است."
+      },
+      {
+        "movieSlug": "parasite-2019",
+        "note": "درس طراحی صحنه: خانه‌ای که پله‌هایش طبقه‌ی اجتماعی را نشان می‌دهند."
+      },
+      {
+        "movieSlug": "spirited-away-2001",
+        "note": "درس رنگ و ریتم: لحظه‌های سکوتی که انیمیشن‌های امروزی جرئتش را ندارند."
+      }
+    ],
+    "createdAt": "2025-03-09",
+    "updatedAt": "2026-10-22",
+    "likes": 41
+  },
+  {
+    "id": "l6",
+    "slug": "90s-sci-fi",
+    "username": "reza",
+    "title": "علمی‌تخیلی دهه‌ی نود",
+    "description": "کوتاه، ولی دارد کامل می‌شود.",
+    "ranked": false,
+    "entries": [
+      {
+        "movieSlug": "the-matrix-1999",
+        "note": null
+      }
+    ],
+    "createdAt": "2026-04-18",
+    "updatedAt": "2026-04-18",
+    "likes": 12
+  },
+  {
+    "id": "l7",
+    "slug": "best-soundtracks",
+    "username": "faramarz",
+    "title": "بهترین موسیقی‌های متن",
+    "description": "فیلم‌هایی که موسیقی‌شان را جدا از فیلم هم گوش می‌دهم.",
+    "ranked": false,
+    "entries": [
+      {
+        "movieSlug": "godfather-1972",
+        "note": "والس پدرخوانده از نینو روتا."
+      },
+      {
+        "movieSlug": "the-matrix-1999",
+        "note": "موسیقی الکترونیک و ارکسترال دان دیویس."
+      },
+      {
+        "movieSlug": "interstellar-2014",
+        "note": "ارگ هانس زیمر؛ بلندترین سکوت فضا."
+      },
+      {
+        "movieSlug": "spirited-away-2001",
+        "note": "پیانوی جو هیسایشی، مخصوصاً در صحنه‌ی قطار."
+      },
+      {
+        "movieSlug": "taxi-driver-1976",
+        "note": "آخرین موسیقی متن برنارد هرمان، با آن ساکسیفون خسته."
+      },
+      {
+        "movieSlug": "the-shawshank-redemption-1994",
+        "note": "موسیقی آرام توماس نیومن که درست در لحظه‌ی آخر اوج می‌گیرد."
+      }
+    ],
+    "createdAt": "2025-09-01",
+    "updatedAt": "2026-11-16",
+    "likes": 25
+  }
+]

@@ -1,0 +1,189 @@
+[
+  {
+    "username": "faramarz",
+    "displayName": "فرامرز",
+    "avatar": null,
+    "bio": "عاشق سینمای کلاسیک و موسیقی فیلم. هر هفته دست‌کم یک فیلم قدیمی.",
+    "location": "تهران",
+    "joinedAt": "2024-03-12",
+    "favorites": [
+      "godfather-1972",
+      "the-shawshank-redemption-1994",
+      "spirited-away-2001",
+      "taxi-driver-1976"
+    ],
+    "watched": [
+      "godfather-1972",
+      "the-matrix-1999",
+      "the-shawshank-redemption-1994",
+      "spirited-away-2001",
+      "taxi-driver-1976",
+      "a-separation-2011",
+      "interstellar-2014",
+      "pulp-fiction-1994"
+    ],
+    "watchlist": [
+      "parasite-2019"
+    ],
+    "following": [
+      "parsa",
+      "mina",
+      "kaveh"
+    ]
+  },
+  {
+    "username": "parsa",
+    "displayName": "پارسا",
+    "avatar": null,
+    "bio": "منتقد آماتور، طرفدار فیلم‌های گنگستری و نوآر.",
+    "location": "شیراز",
+    "joinedAt": "2023-09-01",
+    "favorites": [
+      "godfather-1972",
+      "pulp-fiction-1994",
+      "taxi-driver-1976",
+      "parasite-2019"
+    ],
+    "watched": [
+      "godfather-1972",
+      "the-matrix-1999",
+      "pulp-fiction-1994",
+      "taxi-driver-1976",
+      "parasite-2019",
+      "the-shawshank-redemption-1994",
+      "inception-2010"
+    ],
+    "watchlist": [
+      "a-separation-2011",
+      "spirited-away-2001"
+    ],
+    "following": [
+      "faramarz",
+      "neda"
+    ]
+  },
+  {
+    "username": "neda",
+    "displayName": "ندا مرادی",
+    "avatar": null,
+    "bio": "دانشجوی سینما. درباره‌ی فیلم‌ها زیاد حرف می‌زنم.",
+    "location": "اصفهان",
+    "joinedAt": "2025-01-20",
+    "favorites": [
+      "godfather-1972",
+      "a-separation-2011",
+      "taxi-driver-1976",
+      "spirited-away-2001"
+    ],
+    "watched": [
+      "the-matrix-1999",
+      "godfather-1972",
+      "a-separation-2011",
+      "taxi-driver-1976",
+      "spirited-away-2001",
+      "parasite-2019",
+      "the-shawshank-redemption-1994",
+      "pulp-fiction-1994"
+    ],
+    "watchlist": [
+      "interstellar-2014",
+      "inception-2010"
+    ],
+    "following": [
+      "faramarz",
+      "mina",
+      "reza"
+    ]
+  },
+  {
+    "username": "kaveh",
+    "displayName": "کاوه نوری",
+    "avatar": null,
+    "bio": "فیلم‌ها را دو بار می‌بینم: یک بار برای داستان، یک بار برای تصویر.",
+    "location": "تبریز",
+    "joinedAt": "2024-07-08",
+    "favorites": [
+      "the-matrix-1999",
+      "interstellar-2014",
+      "inception-2010",
+      "spirited-away-2001"
+    ],
+    "watched": [
+      "godfather-1972",
+      "the-matrix-1999",
+      "interstellar-2014",
+      "inception-2010",
+      "spirited-away-2001",
+      "the-shawshank-redemption-1994",
+      "parasite-2019"
+    ],
+    "watchlist": [
+      "taxi-driver-1976"
+    ],
+    "following": [
+      "faramarz"
+    ]
+  },
+  {
+    "username": "mina",
+    "displayName": "مینا صادقی",
+    "avatar": null,
+    "bio": "علمی‌تخیلی، فلسفه و هر چیزی که بعد از تیتراژ پایانی ذهنم را درگیر کند.",
+    "location": "رشت",
+    "joinedAt": "2025-05-30",
+    "favorites": [
+      "the-matrix-1999",
+      "interstellar-2014",
+      "a-separation-2011",
+      "parasite-2019"
+    ],
+    "watched": [
+      "the-matrix-1999",
+      "interstellar-2014",
+      "a-separation-2011",
+      "parasite-2019",
+      "inception-2010",
+      "spirited-away-2001"
+    ],
+    "watchlist": [
+      "godfather-1972",
+      "taxi-driver-1976",
+      "pulp-fiction-1994"
+    ],
+    "following": [
+      "faramarz",
+      "neda",
+      "parsa",
+      "reza"
+    ]
+  },
+  {
+    "username": "reza",
+    "displayName": "رضا فرهادی",
+    "avatar": null,
+    "bio": "کم می‌نویسم، زیاد می‌بینم.",
+    "location": "مشهد",
+    "joinedAt": "2022-11-14",
+    "favorites": [
+      "the-shawshank-redemption-1994",
+      "a-separation-2011",
+      "pulp-fiction-1994"
+    ],
+    "watched": [
+      "godfather-1972",
+      "the-matrix-1999",
+      "the-shawshank-redemption-1994",
+      "a-separation-2011",
+      "pulp-fiction-1994",
+      "taxi-driver-1976",
+      "inception-2010",
+      "interstellar-2014"
+    ],
+    "watchlist": [
+      "spirited-away-2001"
+    ],
+    "following": [
+      "kaveh"
+    ]
+  }
+]
