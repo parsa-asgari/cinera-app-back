@@ -1,0 +1,11 @@
+**
+!Dockerfile
+!pyproject.toml
+!uv.lock
+!piccolo_conf.py
+!app/
+!app/**
+**/__pycache__/
+**/.env*
+**/*.backup
+**/*.dump
