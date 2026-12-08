@@ -16,7 +16,7 @@ TABLES = [
     "article_likes", "article_movies", "articles",
     "list_likes", "list_entries", "film_lists",
     "review_likes", "reviews", "user_films", "favorites",
-    "follows", "sessions", "movies", "users",
+    "follows", "sessions", "movie_edits", "movies", "users", "image_assets",
 ]  # fmt: skip
 
 

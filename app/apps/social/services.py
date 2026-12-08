@@ -219,7 +219,7 @@ async def log_film(viewer: Viewer, movie_slug: str, data: LogFilmInput) -> Revie
     if data.rating is not None and data.rating not in STAR_VALUES:
         raise HTTPException(422, "امتیاز نامعتبر است.")
     if len(data.text) > MAX_REVIEW_LENGTH:
-        raise HTTPException(422, "متن نقد بیش از حد طولانی است.")
+        raise HTTPException(422, "متن نظر بیش از حد طولانی است.")
     if data.watched_on > latest_date_anywhere().date():
         raise HTTPException(422, "تاریخ تماشا نامعتبر است.")
 

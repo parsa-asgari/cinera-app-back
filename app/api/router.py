@@ -2,7 +2,7 @@ from fastapi import APIRouter
 
 from app.schemas import ErrorOut
 
-from . import articles, auth, health, lists, movies, reviews, users
+from . import admin, articles, auth, health, lists, media, movies, reviews, users
 
 api_router = APIRouter(
     prefix="/api/v1",
@@ -12,5 +12,5 @@ api_router = APIRouter(
         422: {"model": ErrorOut, "description": "Invalid input"},
     },
 )
-for module in (health, auth, users, movies, reviews, lists, articles):
+for module in (health, auth, users, movies, reviews, lists, articles, admin, media):
     api_router.include_router(module.router)

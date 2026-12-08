@@ -2,7 +2,7 @@ from fastapi import APIRouter, Response
 
 from app.api.deps import RequiredViewer
 from app.apps.accounts import services
-from app.apps.accounts.schemas import LoginIn, LoginOut, UserOut
+from app.apps.accounts.schemas import LoginIn, LoginOut, SessionProfile
 
 router = APIRouter(prefix="/auth", tags=["auth"])
 
@@ -20,6 +20,7 @@ async def logout(viewer: RequiredViewer) -> None:
 
 
 @router.get("/me")
-async def me(viewer: RequiredViewer) -> UserOut:
+async def me(viewer: RequiredViewer) -> SessionProfile:
     """`getCurrentUser`: the signed-in user, or 401."""
-    return (await services.load_users([viewer.id]))[viewer.id]
+    user = (await services.load_users([viewer.id]))[viewer.id]
+    return SessionProfile(**user.model_dump(), is_staff=viewer.is_staff)

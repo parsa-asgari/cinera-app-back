@@ -24,6 +24,10 @@ class UserProfileOut(UserOut):
     viewer_follows: bool
 
 
+class SessionProfile(UserOut):
+    is_staff: bool
+
+
 class UserStats(CamelModel):
     films: int
     this_year: int

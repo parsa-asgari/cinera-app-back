@@ -27,6 +27,7 @@ class Viewer:
     id: int
     username: str
     token_hash: str
+    is_staff: bool
 
 
 def hash_password(password: str) -> str:
@@ -78,11 +79,11 @@ async def login(email: str, password: str) -> LoginOut:
 async def viewer_for_token(token: str) -> Viewer | None:
     token_hash = hash_token(token)
     row = await fetchrow(
-        'SELECT u.id, u.username FROM sessions s JOIN users u ON u.id = s."user" '
+        'SELECT u.id, u.username, u.is_staff FROM sessions s JOIN users u ON u.id = s."user" '
         "WHERE s.token_hash = {} AND s.expires_at > now() AND u.is_active",
         token_hash,
     )
-    return Viewer(row["id"], row["username"], token_hash) if row else None
+    return Viewer(row["id"], row["username"], token_hash, row["is_staff"]) if row else None
 
 
 async def logout(viewer: Viewer) -> None:

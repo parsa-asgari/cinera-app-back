@@ -1,10 +1,11 @@
 from app.db import fetch
+from app.staff import set_staff
 
 from .factories import login, make_movie, make_user
 
 USER_KEYS = {
     "username", "displayName", "avatar", "bio", "location", "joinedAt",
-    "favorites", "watched", "watchlist", "following",
+    "favorites", "watched", "watchlist", "following", "isStaff",
 }  # fmt: skip
 
 
@@ -59,7 +60,12 @@ async def test_me_with_and_without_token(client):
     assert set(me) == USER_KEYS
     assert me["favorites"] == ["godfather-1972"]
     assert me["joinedAt"] == "2024-01-01"
+    assert me["isStaff"] is False
     assert "passwordHash" not in me and "email" not in me
+
+    await set_staff("parsa", True)
+    resp = await client.get("/api/v1/auth/me", headers=headers)
+    assert resp.json()["isStaff"] is True
 
 
 async def test_logout_invalidates_token(client):

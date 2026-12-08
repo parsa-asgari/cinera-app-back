@@ -144,6 +144,14 @@ def _escape_like(text: str) -> str:
     return text.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
 
 
+TITLE_SEARCH = "(m.title ILIKE {} OR m.farsi_title ILIKE {})"
+
+
+def movie_search_pattern(query: str | None) -> str | None:
+    query = (query or "").strip()[:100]
+    return f"%{_escape_like(query)}%" if query else None
+
+
 SORT_SQL = {
     MovieSort.popular: "popularity DESC, year DESC, id",
     MovieSort.rating: "avg_rating DESC NULLS LAST, popularity DESC, id",
@@ -170,10 +178,8 @@ async def list_movies(
     if decade is not None:
         where.append("m.year >= {} AND m.year < {}")
         args += [decade, decade + 10]
-    q = (q or "").strip()[:100]
-    if q:
-        pattern = f"%{_escape_like(q)}%"
-        where.append("(m.title ILIKE {} OR m.farsi_title ILIKE {} OR m.director ILIKE {})")
+    if pattern := movie_search_pattern(q):
+        where.append(f"({TITLE_SEARCH} OR m.director ILIKE {{}})")
         args += [pattern, pattern, pattern]
     rows = await fetch(
         f"""

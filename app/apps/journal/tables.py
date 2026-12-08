@@ -20,6 +20,7 @@ class Article(Table, tablename="articles"):
     body = JSONB(default=[])
     featured = Boolean(default=False)
     like_count = Integer(default=0)
+    edit_version = Integer(default=0)
 
     articles_category = Check("category IN ('feature', 'essay', 'behind-the-scenes', 'craft')")
     articles_like_count_nonnegative = Check("like_count >= 0")

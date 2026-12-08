@@ -19,7 +19,7 @@ FALLBACK = "خطایی رخ داد. دوباره تلاش کنید."
 NOT_SIGNED_IN = "ابتدا وارد شوید."
 USER_NOT_FOUND = "کاربر پیدا نشد."
 MOVIE_NOT_FOUND = "فیلم پیدا نشد."
-REVIEW_NOT_FOUND = "نقد پیدا نشد."
+REVIEW_NOT_FOUND = "نظر پیدا نشد."
 LIST_NOT_FOUND = "لیست پیدا نشد."
 ARTICLE_NOT_FOUND = "مقاله پیدا نشد."
 

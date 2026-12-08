@@ -10,3 +10,8 @@ class CamelModel(BaseModel):
 
 class ErrorOut(BaseModel):
     error: str
+
+
+class AdminPage[T](CamelModel):
+    items: list[T]
+    total: int

@@ -43,3 +43,12 @@ def page(
 OptionalViewer = Annotated[accounts.Viewer | None, Depends(current_user_optional)]
 RequiredViewer = Annotated[accounts.Viewer, Depends(current_user)]
 Paging = Annotated[Page, Depends(page)]
+
+
+async def staff_user(viewer: RequiredViewer) -> accounts.Viewer:
+    if not viewer.is_staff:
+        raise HTTPException(403)
+    return viewer
+
+
+StaffViewer = Annotated[accounts.Viewer, Depends(staff_user)]

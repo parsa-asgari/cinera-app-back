@@ -4,6 +4,7 @@ from piccolo.columns import (
     DoublePrecision,
     Integer,
     Text,
+    Timestamptz,
     Varchar,
 )
 from piccolo.table import Table
@@ -29,3 +30,12 @@ class Movie(Table, tablename="movies"):
     documentaries = JSONB(default=[])
     soundtrack_composer = Varchar(length=255, default="")
     soundtrack_tracks = JSONB(default=[])
+    edit_version = Integer(default=0)
+
+
+class MovieEdit(Table, tablename="movie_edits"):
+    movie_slug = Varchar(length=120, index=True)
+    actor_id = Integer()
+    actor_username = Varchar(length=50)
+    changes = JSONB()
+    created_at = Timestamptz()
